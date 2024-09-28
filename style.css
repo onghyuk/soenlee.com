@@ -1,0 +1,282 @@
+
+
+
+
+
+body{
+    margin: 0;
+    font-family: "source-han-serif-kr-variable", sans-serif;
+    background-color: rgba(239, 240, 216, 0.831);
+    color: black;
+    font-size: 0.9em;
+}
+
+
+p{
+    margin: 0;
+}
+
+.wrapper{
+    width: 100vw;
+    height: 120vh;
+    padding-bottom: 20vh;
+    
+}
+
+.container{
+    max-width: 70vw;
+    padding-top: 5vh;
+    padding-left: 15vw;
+    padding-right: 15vw;
+    
+    
+}
+
+.header{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-bottom: 5vh;
+    padding-top: 5vh;
+    padding-left: 2em;
+   
+    
+}
+
+.titleHeader{
+    text-overflow: hidden;
+    white-space: nowrap;
+}
+
+.name{
+    padding-left: 0vw;
+    font-variation-settings: "wght" 600;
+}
+
+
+.eng{
+    font-family: "source-han-sans-kr-variable", sans-serif;
+    font-variation-settings: "wght" 300;
+    text-align: -webkit-right;
+}
+
+.korean{
+    font-family: "source-han-sans-kr-variable", sans-serif;
+    font-variation-settings: "wght" 400;
+}
+
+.yearText{
+    margin-left: 2em;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    font-family: "source-han-sans-kr-variable", sans-serif;
+    font-variation-settings: "wght" 400;
+}
+
+.titleText, .spaceText, .categoryText{
+    padding: 0.7vw;
+}
+
+.titleText, .categoryText{
+    font-variation-settings: "wght" 500;
+    
+}
+
+.titleText{
+    cursor: zoom-in;
+}
+
+.spaceText{
+    font-family: "source-han-sans-kr-variable", sans-serif;
+    font-variation-settings: "wght" 300;
+    height: 100%;
+    
+    text-overflow: hidden;
+    white-space: nowrap;
+}
+
+
+
+.box{
+    display: grid;
+    grid-template-columns: 38vw 1fr 1fr;
+    border-bottom: 0.5px dashed rgba(0, 0, 0, 0.9);
+    word-break: keep-all;
+    
+}
+
+
+
+.titleBox{
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    
+}
+
+
+
+.categoryBox{
+    text-align: -webkit-right;
+}
+
+.spaceBox{
+    padding-left: 2em;
+}
+
+
+
+.titleTextFirst, .spaceTextFirst, .categoryTextFirst{
+    border: none;
+    padding: 0.2vw;
+}
+
+.yearText{
+    padding: 0.2vw;
+    font-weight: 250;
+}
+
+.yearNext{
+    margin-top: 8vh;
+}
+
+.monthText{
+    padding: 0.3vw;
+    padding-left: 2vw;
+}
+
+.spaceBox > .award{
+    border-top: 6em solid rgba(255, 255, 255, 0);
+    border-bottom: 6em solid rgba(255, 255, 255, 0);
+    border-left: 2em solid rgba(255, 255, 255, 0);
+    border-right: 2em solid rgba(255, 255, 255, 0);
+}
+
+.spaceBox > .text{
+    border-top: 6em solid rgba(255, 255, 255, 0);
+    border-bottom: 6em solid rgba(255, 255, 255, 0);
+    border-left: 2em solid rgba(255, 255, 255, 0);
+    border-right: 2em solid rgba(255, 255, 255, 0);
+}
+
+.spaceBox > .soloShow{
+    border-top: 6em solid rgba(255, 255, 255, 0);
+    border-bottom: 6em solid rgba(255, 255, 255, 0);
+    border-left: 2em solid rgba(255, 255, 255, 0);
+    border-right: 2em solid rgba(255, 255, 255, 0);
+}
+
+.spaceBox > .groupShow{
+    border-top: 6em solid rgba(255, 255, 255, 0);
+    border-bottom: 6em solid rgba(255, 255, 255, 0);
+    border-left: 2em solid rgba(255, 255, 255, 0);
+    border-right: 2em solid rgba(255, 255, 255, 0);
+}
+
+.spaceBox > .event{
+    border-top: 6em solid rgba(255, 255, 255, 0);
+    border-bottom: 6em solid rgba(255, 255, 255, 0);
+    border-left: 2em solid rgba(255, 255, 255, 0);
+    border-right: 2em solid rgba(255, 255, 255, 0);
+}
+
+.spaceBox > .performanceParticipaint{
+    border-top: 6em solid rgba(255, 255, 255, 0);
+    border-bottom: 6em solid rgba(255, 255, 255, 0);
+    border-left: 2em solid rgba(255, 255, 255, 0);
+    border-right: 2em solid rgba(255, 255, 255, 0);
+}
+
+.spaceBox > .performanceMaking{
+    border-top: 6em solid rgba(255, 255, 255, 0);
+    border-bottom: 6em solid rgba(255, 255, 255, 0);
+    border-left: 2em solid rgba(255, 255, 255, 0);
+    border-right: 2em solid rgba(255, 255, 255, 0);
+}
+
+.award{
+    border-top: 6em solid rgb(85, 255, 255);
+    border-bottom: 6em solid rgb(85, 255, 255);
+    border-left: 2em solid rgb(85, 255, 255);
+    border-right: 2em solid rgb(85, 255, 255);
+    width:fit-content; 
+}
+
+.text{
+    border-top: 6em solid rgb(252, 255, 102);
+    border-bottom: 6em solid rgb(252, 255, 102);
+    border-left: 2em solid rgb(252, 255, 102);
+    border-right: 2em solid rgb(252, 255, 102);
+    width:fit-content;
+}
+
+.event{
+    border-top: 6em solid rgba(191, 191, 191, 0.3);
+    border-bottom: 6em solid rgba(191, 191, 191, 0.3);
+    border-left: 2em solid rgba(191, 191, 191, 0.3);
+    border-right: 2em solid rgba(191, 191, 191, 0.3);
+    width:fit-content;
+}
+
+.soloShow{
+    border-top: 6em solid rgb(253, 76, 76);
+    border-bottom: 6em solid rgb(253, 76, 76);
+    border-left: 2em solid rgb(253, 76, 76);
+    border-right: 2em solid rgb(253, 76, 76);
+    width:fit-content;
+}
+
+.groupShow{
+    border-top: 6em solid rgb(253, 76, 76);
+    border-bottom: 6em solid rgb(253, 76, 76);
+    border-left: 2em solid rgb(253, 76, 76);
+    border-right: 2em solid rgb(253, 76, 76);
+    width:fit-content;
+}
+
+.performanceParticipaint{
+    border-top: 6em solid rgb(131, 253, 135);
+    border-bottom: 6em solid rgb(131, 253, 135);;
+    border-left: 2em solid rgb(131, 253, 135);;
+    border-right: 2em solid rgb(131, 253, 135);;
+    width:fit-content;
+}
+
+.performanceMaking{
+    border-top: 6em solid rgb(131, 253, 135);
+    border-bottom: 6em solid rgb(131, 253, 135);;
+    border-left: 2em solid rgb(131, 253, 135);;
+    border-right: 2em solid rgb(131, 253, 135);;
+    width:fit-content;
+}
+
+.subpage{
+    position: relative;
+    max-width: 70vw;
+    max-height: 80vh;
+    overflow: scroll;
+    -webkit-text-fill-color: black;
+}
+
+.textSubpage{
+    background: linear-gradient(rgb(252, 255, 102) 0%, rgba(239, 240, 216, 0.831) 20%, rgba(239, 240, 216, 0.831) 100%);
+}
+
+.awardSubpage{
+    background: linear-gradient(rgb(85, 255, 255), rgba(239, 240, 216, 0.831) 20%, rgba(239, 240, 216, 0.831) 100%);;
+}
+.subpageContainer{
+    padding: 2em;
+    line-height: 2em;
+    cursor: zoom-out;
+}
+
+.subpageHeader{
+    font-variation-settings: "wght" 600;
+}
+
+.subpageContent{
+    padding-top: 2em;
+    padding-bottom: 5em;
+    max-width: 45vw;
+    font-variation-settings: "wght"400;
+    word-break: keep-all;
+}
