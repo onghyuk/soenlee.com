@@ -6,7 +6,9 @@ const subpageContainer15 = document.getElementById('_15subpage')
 
 
 
+
 const subpageContainer = document.querySelector('.subpage')
+const header = document.querySelector('.header')
 
 title16.addEventListener('click', func16);
 title15.addEventListener('click', func15);
@@ -21,6 +23,7 @@ function func16(){
       } else {
         subpageContainer16.style.display = "none";
       }
+
 }
 
 function func15(){
