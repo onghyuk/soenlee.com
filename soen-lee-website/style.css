@@ -1,0 +1,77 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, "Helvetica Neue", Helvetica, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  background: #fff;
+  color: #171717;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; }
+a { color: inherit; text-decoration: none; text-underline-offset: .25em; }
+a:hover, a[aria-current="page"] { text-decoration: underline; }
+a:focus-visible { outline: 1px solid #171717; outline-offset: 5px; }
+header { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 31px 4.5vw; font-size: .875rem; }
+.brand { white-space: nowrap; letter-spacing: -.025em; }
+.brand span { margin-left: .55em; }
+nav { display: flex; gap: clamp(16px, 2.7vw, 39px); white-space: nowrap; }
+main { margin: 0 auto; }
+.home { width: min(78vw, 1150px); padding-top: clamp(35px, 8.2vh, 102px); padding-bottom: 90px; }
+figure { margin: 0; }
+.exhibition-image { display: block; max-width: 100%; width: auto; height: auto; max-height: none; margin: 0 auto; }
+.image-placeholder { aspect-ratio: 16 / 10; display: grid; place-items: center; background: #efefed; color: #686862; font-size: .8125rem; }
+figcaption { font-size: .8125rem; padding-top: 16px; line-height: 1.7; }
+figcaption p { margin: 0; }
+.context { color: #616161; }
+.photo-credit { display: block; color: #616161; }
+.inner { width: min(78vw, 1150px); padding-top: clamp(55px, 12vh, 144px); padding-bottom: 100px; }
+.content { max-width: 760px; }
+h1 { margin: 0 0 36px; font-size: 1.125rem; font-weight: 400; letter-spacing: -.02em; }
+h2 { font-size: .9375rem; font-weight: 400; margin: 0 0 14px; }
+p { margin-top: 0; }
+.empty { color: #626262; font-size: .875rem; }
+.cv-group { margin-bottom: 44px; }
+.cv-list { margin: 0; }
+.cv-entry { display: grid; grid-template-columns: 5em 1fr; gap: 12px; margin: 8px 0; font-size: .9375rem; }
+.cv-entry dt, .cv-entry dd { margin: 0; }
+.contact-list { margin: 0; }
+.contact-list div { display: grid; grid-template-columns: 6em minmax(0, 1fr); gap: 12px; margin-bottom: 18px; }
+.contact-list dt, .contact-list dd { margin: 0; font-size: .9375rem; overflow-wrap: anywhere; }
+.contact-list a, .download { text-decoration: underline; }
+.download { display: inline-block; margin-top: 28px; font-size: .875rem; }
+@media (max-width: 640px) {
+  header { padding: 23px 6vw; align-items: flex-start; gap: 14px; }
+  .brand { display: flex; flex-direction: column; line-height: 1.25; }
+  .brand span { margin: 3px 0 0; }
+  nav { gap: 18px; }
+  .home, .inner { width: 88vw; }
+  .home { padding-top: 48px; }
+  .inner { padding-top: 65px; }
+  .image-placeholder { aspect-ratio: 4 / 3; }
+  figcaption { padding-top: 13px; }
+  h1 { margin-bottom: 28px; }
+  .cv-entry { grid-template-columns: 3.4em 1fr; }
+}
+@media (max-width: 340px) {
+  nav { gap: 10px; }
+}
+
+/* Home: photograph fills the viewport, with navigation and caption overlaid. */
+.home-page { background: #efefed; }
+.home-page header { position: absolute; inset: 0 0 auto; z-index: 2; }
+.home-page .home { width: 100%; height: 100vh; height: 100svh; min-height: 330px; padding: 0; margin: 0; }
+.home-page figure { position: relative; width: 100%; height: 100%; overflow: hidden; isolation: isolate; }
+.home-page .image-placeholder, .home-page .exhibition-image { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; }
+.home-page .exhibition-image { object-fit: cover; object-position: center; }
+.home-page figcaption { position: absolute; z-index: 1; inset: auto 4.5vw max(26px, env(safe-area-inset-bottom)) 4.5vw; padding: 0; }
+.home-page.with-photo { color: white; }
+.home-page.with-photo .context, .home-page.with-photo .photo-credit { color: inherit; }
+.home-page.with-photo figure::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to bottom, rgb(0 0 0 / .30), transparent 22%, transparent 73%, rgb(0 0 0 / .32)); }
+.home-page.with-photo.dark-type { color: #171717; }
+.home-page.with-photo.dark-type figure::after { background: linear-gradient(to bottom, rgb(255 255 255 / .45), transparent 22%, transparent 73%, rgb(255 255 255 / .45)); }
+@media (max-width: 640px) {
+  .home-page figcaption { inset: auto 6vw max(23px, env(safe-area-inset-bottom)) 6vw; }
+  .home-page .exhibition-image { object-position: var(--mobile-position, center) !important; }
+}

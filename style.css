@@ -95,7 +95,7 @@ a{
 }
 
 .titleText{
-    cursor: zoom-in;
+    cursor: help;
 }
 
 .spaceText{
@@ -104,6 +104,7 @@ a{
     
     text-overflow: hidden;
     white-space: nowrap;
+    text-align: left;
 }
 
 
@@ -111,6 +112,7 @@ a{
 .box{
     display: grid;
     grid-template-columns: 38vw 1fr 1fr;
+    grid-template-rows: auto;
     border-top: 0.5px dashed rgba(0, 0, 0, 0);
     border-bottom: 0.5px dashed rgba(0, 0, 0, 0);
     word-break: keep-all;
@@ -184,8 +186,8 @@ a{
 .spaceBox > .performanceParticipaint{
     border-top: 4em solid rgba(255, 255, 255, 0);
     border-bottom: 4em solid rgba(255, 255, 255, 0);
-    border-left: 2em round rgba(255, 255, 255, 0);
-    border-right: 2em round rgba(255, 255, 255, 0);
+    border-left: 2em solid rgba(255, 255, 255, 0);
+    border-right: 2em solid rgba(255, 255, 255, 0);
 }
 
 .spaceBox > .performanceMaking{
@@ -309,21 +311,37 @@ a{
     width:fit-content;
 }
 
+.subpageBox{
+    grid-column: 1 / -1;
+}
+
 .subpage{
     position: relative;
-    max-width: 70vw;
-    max-height: 70vh;
     overflow-y: scroll;
     -webkit-text-fill-color: black;
     -ms-overflow-style: none;
+    max-height: 0;
+    overflow: hidden;
+
+    cursor: n-resize;
+
+    transition: max-height 1s ease;
 }
+
+.subpage.expanded {
+    height: fit-content;
+    cursor: n-resize;
+    transition: max-height 1s ease;
+  }
+
 
 .subpage::-webkit-scrollbar{
     display:none;
   }
 
+
 .textSubpage{
-    border-top: 0.2em solid rgb(255, 255, 0,0);
+    border-top: 0em solid rgb(255, 255, 0,0);
     border-bottom: 0.2em solid rgb(255, 255, 0,0);
     border-left: 0.2em dashed rgb(255, 255, 0);
     border-right:0.2em dashed rgb(255, 255, 0);
@@ -341,7 +359,7 @@ a{
 .subpageContainer{
     padding-left: 3em;
     line-height: 2em;
-    cursor: zoom-out;
+    
 }
 
 .subpageHeader{
@@ -353,7 +371,7 @@ a{
     max-width: 45vw;
     font-variation-settings: "wght" 450;
     word-break: keep-all;
-    text-indent: 1em;
+    text-indent: 2em;
 }
 
 .quote{
